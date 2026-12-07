@@ -1,66 +1,66 @@
 {
-  "updated": "2026-11-30T18:40:03Z",
-  "totalBytes": 27331399,
+  "updated": "2026-12-07T18:44:45Z",
+  "totalBytes": 27617591,
   "languages": [
     {
       "name": "Rust",
-      "bytes": 10249284,
-      "pct": 37.5
+      "bytes": 10381336,
+      "pct": 37.59
     },
     {
       "name": "C++",
-      "bytes": 7127464,
-      "pct": 26.08
+      "bytes": 7143847,
+      "pct": 25.87
     },
     {
       "name": "TypeScript",
-      "bytes": 4014515,
-      "pct": 14.69
+      "bytes": 4077787,
+      "pct": 14.77
     },
     {
       "name": "Kotlin",
       "bytes": 1274806,
-      "pct": 4.66
+      "pct": 4.62
+    },
+    {
+      "name": "Python",
+      "bytes": 1064568,
+      "pct": 3.85
     },
     {
       "name": "C#",
       "bytes": 1054678,
-      "pct": 3.86
-    },
-    {
-      "name": "Python",
-      "bytes": 1037358,
-      "pct": 3.8
+      "pct": 3.82
     },
     {
       "name": "OpenQASM",
       "bytes": 875993,
-      "pct": 3.21
+      "pct": 3.17
     },
     {
       "name": "JavaScript",
-      "bytes": 352949,
-      "pct": 1.29
+      "bytes": 353333,
+      "pct": 1.28
     },
     {
       "name": "Shell",
-      "bytes": 331102,
-      "pct": 1.21
+      "bytes": 350205,
+      "pct": 1.27
     },
     {
       "name": "QML",
       "bytes": 261485,
-      "pct": 0.96
+      "pct": 0.95
     },
     {
       "name": "CSS",
-      "bytes": 223064,
-      "pct": 0.82
+      "bytes": 224902,
+      "pct": 0.81
     },
     {
       "name": "Java",
       "bytes": 141623,
-      "pct": 0.52
+      "pct": 0.51
     },
     {
       "name": "HTML",
@@ -70,21 +70,21 @@
     {
       "name": "Jupyter Notebook",
       "bytes": 78032,
-      "pct": 0.29
+      "pct": 0.28
     },
     {
       "name": "CMake",
-      "bytes": 70943,
-      "pct": 0.26
+      "bytes": 74832,
+      "pct": 0.27
+    },
+    {
+      "name": "TeX",
+      "bytes": 55405,
+      "pct": 0.2
     },
     {
       "name": "PLpgSQL",
       "bytes": 33755,
-      "pct": 0.12
-    },
-    {
-      "name": "TeX",
-      "bytes": 33344,
       "pct": 0.12
     },
     {

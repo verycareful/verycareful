@@ -1,81 +1,67 @@
 {
-  "generated": "2026-11-30T18:40:26.241Z",
+  "generated": "2026-12-07T18:45:12.326Z",
   "weeks": [
-    "Oct 12",
     "Oct 19",
     "Oct 26",
     "Nov 2",
     "Nov 9",
     "Nov 16",
     "Nov 23",
-    "Nov 30"
+    "Nov 30",
+    "Dec 7"
   ],
   "repos": [
     {
       "repo": "kern-desktop",
       "weeks": [
-        1,
         14,
         32,
         84,
         39,
         0,
         32,
+        3,
         0
       ],
-      "total": 202
+      "total": 204
     },
     {
       "repo": "kernkraft",
       "weeks": [
-        19,
         36,
         9,
         13,
         16,
         36,
         17,
-        0
-      ],
-      "total": 146
-    },
-    {
-      "repo": "dotfiles",
-      "weeks": [
-        26,
-        3,
-        16,
-        12,
         5,
-        0,
-        25,
         0
       ],
-      "total": 87
+      "total": 132
     },
     {
       "repo": "kern-android",
       "weeks": [
-        0,
         0,
         4,
         23,
         0,
         0,
         18,
-        1
+        3,
+        0
       ],
-      "total": 46
+      "total": 48
     },
     {
       "repo": "FLOP",
       "weeks": [
         0,
         0,
-        0,
         1,
         0,
         25,
+        0,
         0,
         0
       ],
@@ -84,23 +70,23 @@
     {
       "repo": "lindblad",
       "weeks": [
-        5,
         0,
         0,
         6,
         4,
         3,
-        3,
+        5,
+        0,
         0
       ],
-      "total": 21
+      "total": 18
     },
     {
       "repo": "verycareful",
       "weeks": [
-        0,
         1,
         2,
+        0,
         0,
         0,
         0,
