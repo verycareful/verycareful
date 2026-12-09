@@ -15,6 +15,7 @@ LANG_COLORS = {
     "C#": "#178600", "Java": "#b07219", "HTML": "#e34c26",
     "CSS": "#563d7c", "CMake": "#DA3434", "Shell": "#89e051",
     "Rust": "#dea584", "Go": "#00ADD8", "Dart": "#00B4AB",
+    "OpenQASM": "#0aa8a7",
 }
 
 def _headers():

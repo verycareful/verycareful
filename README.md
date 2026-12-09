@@ -37,9 +37,9 @@ Three clusters of repositories that build on each other. Everything else is in t
 
 ### kern · document tools that never touch the network
 
-- **[kernkraft](https://github.com/verycareful/kernkraft)** · The shared Rust core: document formats, PDF page operations (extract, split, merge, rotate, reorder) with MuPDF rendering, and atomic saves. No crate in it may depend on an HTTP, socket or async runtime, and CI checks that.
+- **[kernkraft](https://github.com/verycareful/kernkraft)** · The shared Rust core: document formats, a PDF library of its own (reading, editing, saving, text, fonts and rendering), and atomic saves. No crate in it may depend on an HTTP, socket or async runtime, and CI checks that.
 - **[kern - desktop](https://github.com/verycareful/kern-desktop)** · The desktop app on that core, in Tauri. Early development.
-- **[kern - android](https://github.com/verycareful/kern)** · The Android toolkit, with **zero network permissions, not now and not ever**. Reads and writes xlsx, xls, csv, docx, pptx, pdf and epub in place through Android's "Open with", with no app-owned folder and no sync. Kotlin and Jetpack Compose, Apache POI for office formats, MuPDF for PDF.
+- **[kern - android](https://github.com/verycareful/kern-android)** · The Android toolkit, with **zero network permissions, not now and not ever**. Reads and writes xlsx, xls, csv, docx, pptx, pdf, epub, Markdown and plain text in place through Android's "Open with", with no app-owned folder and no sync. Kotlin and Jetpack Compose, Apache POI for office formats, kernkraft for PDF.
 
 ### Terramax · Minecraft worlds at continental scale
 

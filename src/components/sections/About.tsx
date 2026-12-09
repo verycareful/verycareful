@@ -18,6 +18,8 @@ const LANG_COLORS: Record<string, string> = {
   "CSS":        "#563d7c",
   "CMake":      "#DA3434",
   "Shell":      "#89e051",
+  "Rust":       "#dea584",
+  "OpenQASM":   "#0aa8a7",
 };
 
 function useLangStats(username: string) {

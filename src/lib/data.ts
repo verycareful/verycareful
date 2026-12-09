@@ -99,12 +99,12 @@ export const CLUSTERS: Cluster[] = [
   {
     name: "kern",
     sub: "Document tools that never touch the network",
-    desc: "kern is a document toolkit that never needs the network. kernkraft is the shared Rust core: document formats, PDF page operations (extract, split, merge, rotate, reorder) and the file operations around them, with atomic saves. No crate in it may depend on an HTTP, socket or async runtime, and CI checks that. kern - desktop wraps the core in a Tauri app. kern - android is the Kotlin app, with document viewers and a PowerPoint editor, and moves onto the same core later.",
+    desc: "kern is a document toolkit that never needs the network. kernkraft is the shared Rust core: document formats, PDF page operations (extract, split, merge, rotate, reorder) and the file operations around them, with atomic saves. No crate in it may depend on an HTTP, socket or async runtime, and CI checks that. kern - desktop wraps the core in a Tauri app. kern - android is the Kotlin app, with viewers and editors for office files, PDF, EPUB, Markdown and plain text. Its PDF handling already runs on kernkraft and the rest moves onto the core later.",
     cat: "Privacy",
     members: [
-      { name: "kernkraft",     role: "Shared core: formats, PDF operations, atomic save", stack: "Rust · MuPDF",             status: "active",            repo: "github.com/verycareful/kernkraft", fig: "pages" },
+      { name: "kernkraft",     role: "Shared core: formats, PDF operations, atomic save", stack: "Rust · own PDF engine",    status: "active",            repo: "github.com/verycareful/kernkraft", fig: "pages" },
       { name: "kern - desktop", role: "Desktop app on the shared core",                   stack: "Rust · Tauri · TypeScript", status: "early development", repo: "github.com/verycareful/kern-desktop", fig: "window" },
-      { name: "kern - android", role: "Android app: viewers and a PowerPoint editor",     stack: "Kotlin · Compose · MuPDF",  status: "active",            repo: "github.com/verycareful/kern", fig: "phone" },
+      { name: "kern - android", role: "Android app: viewers and editors for office, PDF and text files", stack: "Kotlin · Compose · Apache POI", status: "active",         repo: "github.com/verycareful/kern-android", fig: "phone" },
     ],
   },
   {
@@ -127,8 +127,8 @@ export const INDEX: IndexProject[] = [
   { name: "lindblad-site",            cat: "Web",          status: "active",         year: "2026", stack: "React · TypeScript",         repo: "github.com/verycareful/lindblad-site" },
   { name: "Terramax",                 cat: "Systems",      status: "active",         year: "2026", stack: "Java · Fabric · Gradle",     repo: "github.com/verycareful/Terramax" },
   { name: "realworld",                cat: "Systems",      status: "maintained",     year: "2026", stack: "Java · Fabric",              repo: "github.com/verycareful/realworld" },
-  { name: "kern - android",           cat: "Privacy",      status: "active",         year: "2026", stack: "Kotlin · Compose · MuPDF",   repo: "github.com/verycareful/kern" },
-  { name: "kernkraft",                cat: "Privacy",      status: "active",         year: "2026", stack: "Rust · MuPDF",               repo: "github.com/verycareful/kernkraft" },
+  { name: "kern - android",           cat: "Privacy",      status: "active",         year: "2026", stack: "Kotlin · Compose · Apache POI", repo: "github.com/verycareful/kern-android" },
+  { name: "kernkraft",                cat: "Privacy",      status: "active",         year: "2026", stack: "Rust · own PDF engine",      repo: "github.com/verycareful/kernkraft" },
   { name: "kern - desktop",           cat: "Privacy",      status: "early development", year: "2026", stack: "Rust · Tauri · TypeScript", repo: "github.com/verycareful/kern-desktop" },
   { name: "MAD Optimizer",            cat: "Systems",      status: "active",         year: "2026", stack: "C++17 · CMake · Python",     repo: "github.com/verycareful/MAD" },
   { name: "dotfiles",                 cat: "Systems",      status: "active",         year: "2026", stack: "Hyprland · QML · Shell",     repo: "github.com/verycareful/dotfiles" },
@@ -161,6 +161,16 @@ export const INDEX: IndexProject[] = [
  */
 export const NOTEBOOK: NotebookEntry[] = [
   {
+    date: "Dec 2026", tag: "PRIVACY",
+    title: "CI that fails when it checked nothing",
+    body: "kernkraft's CI compares the text positions its PDF engine produces with what `pdftotext -bbox` reports for the same pages, within 1 pt along the line. A script that finds no files to check has nothing to disagree with, so it exits green. Seven of the check scripts now fail when they checked nothing.",
+  },
+  {
+    date: "Dec 2026", tag: "QUANTUM",
+    title: "Every snapshot gets benchmarked, so I can't touch the machine",
+    body: "lindblad 1.1.32.0 is a performance release, and I benchmark every snapshot. Anything else running on the machine shifts the numbers, so I leave it alone while a run is going. Waiting on those runs takes up most of the several weeks the release has been open.",
+  },
+  {
     date: "Oct 2026", tag: "QUANTUM",
     title: "Writing COBYLA and Nelder-Mead from the papers",
     body: "FLOP is the optimizer library lindblad's variational algorithms call, and every algorithm in it is written from the original paper: Powell for COBYLA, Lagarias, Reeds, Wright and Wright for Nelder-Mead. Each one shipped first and got its full test suite one release later. COBYLA's suite found two problems. Nelder-Mead's found seven.",
@@ -170,20 +180,10 @@ export const NOTEBOOK: NotebookEntry[] = [
     title: "An SVD that changed with the heap layout",
     body: "autonne's divide-and-conquer SVD returned different output for the same matrix depending on where the heap put things, but only when GCC built it for an FMA target. lindblad's MPS backend splits every bond with it, so a run could not reproduce itself. The report went upstream as autonne issue #20, and lindblad 1.1.31.3 shipped with reproducible factorisations.",
   },
-  {
-    date: "Oct 2026", tag: "PRIVACY",
-    title: "No network code, enforced by the build",
-    body: "kernkraft has a rule a privacy policy cannot give you: no crate in it may depend on an HTTP client, a socket library or an async runtime. cargo deny fails the build if one appears, so the rule covers dependencies of dependencies too, not just the crates I remember to check.",
-  },
-  {
-    date: "Sep 2026", tag: "SYSTEMS",
-    title: "Testing terrain at 100,000-block scale",
-    body: "Terramax puts tectonic plates about 100,000 blocks apart. Checking one plate boundary in-game means flying there after every change. So the terrain maths is moving into a core module with no Minecraft dependency, and a standalone simulator renders it instead.",
-  },
 ];
 
 export const CURRENTLY: Currently[] = [
-  { k: "Working on", v: "the statevector simulator optimiser in lindblad" },
+  { k: "Still working on", v:"the statevector simulator optimiser in lindblad" },
   { k: "Building",   v: "kern - desktop as the system's default file manager, with clipboard and drag-and-drop that work with other apps" },
   { k: "Located",    v: "Chennai, India · SRM IST Vadapalani" },
 ];

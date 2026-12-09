@@ -4,6 +4,20 @@ Entries retired from the Lab Notebook section of the site. They are kept here
 so nothing is lost, and nothing in this file is rendered. To bring one back,
 copy it into `NOTEBOOK` in `src/lib/data.ts`.
 
+Archived in December 2026 (Vol. III, Issue 07).
+
+## No network code, enforced by the build
+
+Oct 2026 · PRIVACY
+
+kernkraft has a rule a privacy policy cannot give you: no crate in it may depend on an HTTP client, a socket library or an async runtime. cargo deny fails the build if one appears, so the rule covers dependencies of dependencies too, not just the crates I remember to check.
+
+## Testing terrain at 100,000-block scale
+
+Sep 2026 · SYSTEMS
+
+Terramax puts tectonic plates about 100,000 blocks apart. Checking one plate boundary in-game means flying there after every change. So the terrain maths is moving into a core module with no Minecraft dependency, and a standalone simulator renders it instead.
+
 Archived in October 2026 (Vol. III, Issue 06).
 
 ## AI replaces coders. It won't replace engineers.
