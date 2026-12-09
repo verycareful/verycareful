@@ -199,9 +199,13 @@ export default function QuantumCanvas({ tipRef }: QuantumCanvasProps) {
         if (p.y > H + 20) p.y = -20;
         if (p.measured && p.measureTimer !== undefined) {
           p.measureTimer -= dt;
-          if (p.measureTimer <= 0) p.measured = false;
         }
       }
+
+      // A measured qubit has collapsed: once its flash has faded out it is removed.
+      partsRef.current = partsRef.current.filter(
+        (p) => !(p.measured && (p.measureTimer ?? 0) <= 0)
+      );
 
       // Entanglement lines
       for (let i = 0; i < ps.length; i++) {
