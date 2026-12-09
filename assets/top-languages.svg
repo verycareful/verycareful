@@ -24,36 +24,36 @@
 <text x="36" y="61" class="lbl">Rust</text>
 <rect x="144" y="50" width="534" height="9" rx="2" class="bg2"/>
 <rect x="144" y="50" width="200" height="9" rx="2" fill="#dea584" opacity="0.9"/>
-<text x="684" y="61" class="val">37.6%</text>
+<text x="684" y="61" class="val">37.5%</text>
 <rect x="24" y="86" width="7" height="7" fill="#f34b7d"/>
 <text x="36" y="95" class="lbl">C++</text>
 <rect x="144" y="84" width="534" height="9" rx="2" class="bg2"/>
-<rect x="144" y="84" width="138" height="9" rx="2" fill="#f34b7d" opacity="0.9"/>
-<text x="684" y="95" class="val">25.9%</text>
+<rect x="144" y="84" width="137" height="9" rx="2" fill="#f34b7d" opacity="0.9"/>
+<text x="684" y="95" class="val">25.8%</text>
 <rect x="24" y="120" width="7" height="7" fill="#3178c6"/>
 <text x="36" y="129" class="lbl">TypeScript</text>
 <rect x="144" y="118" width="534" height="9" rx="2" class="bg2"/>
 <rect x="144" y="118" width="78" height="9" rx="2" fill="#3178c6" opacity="0.9"/>
-<text x="684" y="129" class="val">14.8%</text>
+<text x="684" y="129" class="val">14.7%</text>
 <rect x="24" y="154" width="7" height="7" fill="#A97BFF"/>
 <text x="36" y="163" class="lbl">Kotlin</text>
 <rect x="144" y="152" width="534" height="9" rx="2" class="bg2"/>
-<rect x="144" y="152" width="24" height="9" rx="2" fill="#A97BFF" opacity="0.9"/>
-<text x="684" y="163" class="val">4.6%</text>
+<rect x="144" y="152" width="25" height="9" rx="2" fill="#A97BFF" opacity="0.9"/>
+<text x="684" y="163" class="val">4.8%</text>
 <rect x="24" y="188" width="7" height="7" fill="#3572A5"/>
 <text x="36" y="197" class="lbl">Python</text>
 <rect x="144" y="186" width="534" height="9" rx="2" class="bg2"/>
 <rect x="144" y="186" width="20" height="9" rx="2" fill="#3572A5" opacity="0.9"/>
-<text x="684" y="197" class="val">3.9%</text>
+<text x="684" y="197" class="val">3.8%</text>
 <rect x="24" y="222" width="7" height="7" fill="#178600"/>
 <text x="36" y="231" class="lbl">C#</text>
 <rect x="144" y="220" width="534" height="9" rx="2" class="bg2"/>
 <rect x="144" y="220" width="20" height="9" rx="2" fill="#178600" opacity="0.9"/>
 <text x="684" y="231" class="val">3.8%</text>
-<rect x="24" y="256" width="7" height="7" fill="#888888"/>
+<rect x="24" y="256" width="7" height="7" fill="#0aa8a7"/>
 <text x="36" y="265" class="lbl">OpenQASM</text>
 <rect x="144" y="254" width="534" height="9" rx="2" class="bg2"/>
-<rect x="144" y="254" width="16" height="9" rx="2" fill="#888888" opacity="0.9"/>
+<rect x="144" y="254" width="16" height="9" rx="2" fill="#0aa8a7" opacity="0.9"/>
 <text x="684" y="265" class="val">3.2%</text>
 <rect x="24" y="290" width="7" height="7" fill="#f1e05a"/>
 <text x="36" y="299" class="lbl">JavaScript</text>
