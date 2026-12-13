@@ -57,7 +57,7 @@ export default function RootLayout({
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('theme');document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'paper');}catch(e){document.documentElement.setAttribute('data-theme','paper');}})();`,
+            __html: `(function(){document.documentElement.setAttribute('data-js','');try{var t=localStorage.getItem('theme');document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'paper');}catch(e){document.documentElement.setAttribute('data-theme','paper');}})();`,
           }}
         />
       </head>
