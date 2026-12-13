@@ -126,6 +126,13 @@ html[data-theme="dark"] body::before { mix-blend-mode: screen; opacity: 0.03; }
 .frame { max-width: 1320px; margin: 0 auto; padding: 0 32px; position: relative; }
 @media (max-width: 720px) { .frame { padding: 0 20px; } }
 
+/* The wrapper around the desktop site takes no box of its own. On a narrow
+   screen with scripts on, it stays hidden until the mobile site replaces it;
+   with scripts off, the desktop site is what there is to read. The width
+   matches the query in useIsMobile. */
+.site-desktop { display: contents; }
+@media (max-width: 767.98px) { html[data-js] .site-desktop { display: none; } }
+
 /* ─── Section marker ──────────────────────────────────── */
 .section-marker {
   display: flex;
